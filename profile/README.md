@@ -4,6 +4,7 @@
 
 | Platform | Repo | Skills for |
 | --- | --- | --- |
+| All 9 platforms | [postonce-skills](https://github.com/postoncehq/postonce-skills) | one post written natively for every platform, content calendars, hooks, viral formats |
 | LinkedIn | [linkedin-mcp](https://github.com/postoncehq/linkedin-mcp) | posts, carousels, formatting, headlines, profile |
 | Instagram | [instagram-mcp](https://github.com/postoncehq/instagram-mcp) | captions, carousels, Reel scripts, bios, hashtags |
 | TikTok | [tiktok-mcp](https://github.com/postoncehq/tiktok-mcp) | scripts, hooks, captions, photo slideshows |
@@ -22,7 +23,7 @@ Every repo also includes a content calendar skill that plans and schedules a few
 
 ```bash
 claude plugin marketplace add postoncehq/plugins
-claude plugin install instagram-mcp@postoncehq
+claude plugin install postonce@postoncehq
 ```
 
 Setup for every client: [postonce.to/integrations](https://postonce.to/integrations) · Try PostOnce free for 7 days, no card.
