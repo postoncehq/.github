@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.png" alt="PostOnce social media MCP servers for Claude, ChatGPT, Cursor and Codex" width="100%"></p>
 
-**MCP servers and skills that let AI agents write, publish and schedule social media posts.** Each repo connects Claude, ChatGPT, Cursor, Codex or any MCP client to one platform through its official API via [PostOnce](https://postonce.to), and ships Agent Skills for writing content that works there. No scraping, no browser automation, no developer app.
+**MCP servers and skills that let AI agents write, publish and schedule social media posts.** Each repo connects Claude, ChatGPT, Cursor, Codex or any MCP client to one platform through its official API via [PostOnce](https://postonce.to?utm_source=github&utm_campaign=org-profile), and ships Agent Skills for writing content that works there. No scraping, no browser automation, no developer app.
 
 | Platform | Repo | Skills for |
 | --- | --- | --- |
@@ -26,4 +26,4 @@ claude plugin marketplace add postoncehq/plugins
 claude plugin install postonce@postoncehq
 ```
 
-Setup for every client: [postonce.to/integrations](https://postonce.to/integrations) · Try PostOnce free for 7 days, no card.
+Setup for every client: [postonce.to/integrations](https://postonce.to/integrations?utm_source=github&utm_campaign=org-profile) · Try PostOnce free for 7 days, no card.
